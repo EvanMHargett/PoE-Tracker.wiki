@@ -10,7 +10,6 @@ Schema of the SQLAlchemy database
 | username    | string    | not null, unique |
 | email       | string    | not null, unique |
 | hashedPassword | string | not null |
-| profilePhotoUrl | string |  |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 * unique constraint on `username`
