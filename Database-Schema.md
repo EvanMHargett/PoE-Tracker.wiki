@@ -31,8 +31,8 @@ Schema of the SQLAlchemy database
 | input1Quantity     | integer  | not null |
 | input2Id     | integer  | foreign key |
 | input2Quantity     | integer  | |
-| output1Id     | integer  | not null, foreign key |
-| output1Quantity     | integer  | not null |
+| outputId     | integer  | not null, foreign key |
+| outputQuantity     | integer  | not null |
 | cost     | integer  | not null |
 | revenue     | integer  | not null |
 | trades     | integer  | not null |
