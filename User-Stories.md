@@ -240,7 +240,7 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
 
    - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
 
-5.  **Given** that I'm an admin user
+5. **Given** that I'm an admin user
    - **When** I view flips on the main page
    - **Then** I have the option to edit and delete them via clicking on icons
 
