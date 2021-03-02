@@ -267,6 +267,10 @@ As a user, I want to be able to favorite flips such that I can view them more ea
 
   - The user must be logged in
 
+- How can a user unfavorite a flip?
+  - Once a user has favorited a flip, they can unfavorite it by clicking the same button. The button will be differently styled based on the user's favorite status
+
+
 
 
 ## Favorites Acceptance Criteria
