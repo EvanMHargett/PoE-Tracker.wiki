@@ -238,15 +238,15 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
    - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
 
 
-# Flips
+# Favorites
 
 
-As a user, I want to be able to see all flips on the site. As a logged in user, I want to be able to create my own.
-## Flips Questions
+As a user, I want to be able to favorite flips such that I can view them more easily.
+## Favorites Questions
 
-- What route will be used for displaying flips?
+- What route will be used for displaying favorited flips?
 
-  - The "/" route will be used
+  - The "/users/:id/favorites" route will be used
 
 - What information will a flip display?
 
@@ -254,40 +254,155 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
 
 - What routes should be used to create a flip?
 
-  - We will use "/flips/new" route
+  - Favorites will be created using a button beside each flip on the main page.
 
-- What is required for a user to make a post?
+- What is required for a user to make a favorite?
 
   - The user must be logged in
-  - The user must provide at least 1 input item with a quantity used, and 1 output item with a quantity expected
-
-- Will the main page of flips be filtered at all?
-
-  - It will be sorted by profit, but unfiltered (all flips visisble)
 
 
-## Flips Acceptance Criteria
+
+## Favorites Acceptance Criteria
 
 1. **Given** that I'm a user who has not signed up yet and
 
    - **When** I'm on the / route
-   - **Then** there will be a page displaying all the flips, with a note that says to login to be able to comment/favorite
+   - **Then** there will a note that to favorite flips I need to login
 
-2. **Given** that I'm a logged out user and 
-   - **When** I'm on the /flips/new route
-   - **Then** I will be redirect to the '/login' route and given an error message
+2. **Given** that I'm a logged in user and 
+   - **When** I'm on the / route
+   - **Then** flips will have an icon that allows me to favorite it next to each flip
+
+2. **Given** that I'm a logged in user and 
+   - **When** I'm on the / route and have favorited a flip
+   - **Then** the icon will be colored and the user can click it again to unfavorite it
+
+3. **When** I'm on the /user/:id/favorites for my own user id
+
+   - **Then** I will see all the flips that I have favorited
+
+3. **When** I'm on the /user/:id/favorites for another users' user id
+
+   - **Then** I will see a message stating you can only see your own favorites
+
+# Favorites
 
 
-3. **When** I try to fill out the form without a required input
+As a user, I want to be able to favorite flips such that I can view them more easily.
+## Favorites Questions
 
-   - **Then** at the top of the form, I will see a red message Please fill in all required fields
+- What route will be used for displaying favorited flips?
 
-4. **When** I try to fill out the form with all fields 
+  - The "/users/:id/favorites" route will be used
 
-   - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
+- What information will a flip display?
+
+  - The items required, output items, total price, total revenue, profit, and profit per trade.
+
+- What routes should be used to create a flip?
+
+  - Favorites will be created using a button beside each flip on the main page.
+
+- What is required for a user to make a favorite?
+
+  - The user must be logged in
+
+
+
+## Favorites Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+
+   - **When** I'm on the / route
+   - **Then** there will a note that to favorite flips I need to login
+
+2. **Given** that I'm a logged in user and 
+   - **When** I'm on the / route
+   - **Then** flips will have an icon that allows me to favorite it next to each flip
+
+2. **Given** that I'm a logged in user and 
+   - **When** I'm on the / route and have favorited a flip
+   - **Then** the icon will be colored and the user can click it again to unfavorite it
+
+3. **When** I'm on the /user/:id/favorites for my own user id
+
+   - **Then** I will see all the flips that I have favorited
+
+3. **When** I'm on the /user/:id/favorites for another users' user id
+
+   - **Then** I will see a message stating you can only see your own favorites
+
+
+
+
+# Search
+
+
+As a user, I can search for flips by multiple categories.
+## Search Questions
+
+- What route will be used for displaying searched flips?
+
+  - The "/search/:query" route will be used
+
+- What information will a flip display?
+
+  - The items required, output items, total price, total revenue, profit, and profit per trade.
+
+- What routes should a flip be searchable by?
+
+  - Flips will be searchable by name of output/input, profit, profit/trade, and cost. 
+
+
+
+
+## Search Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+
+   - **When** I'm on the / route
+   - **Then** there will be a search bar/ filter options that allow me to refine the flips I see
+
+2. **Given** that I have inputted some search criteria
+   - **Then** I will only see flips that match that criteria
 
 
 
 
 
+
+
+# Comments
+
+
+As a user, I can comment on flips to store information for later.
+## Comments Questions
+
+- What route will be used for displaying searched flips?
+
+  - Comments should be displayed under all relevant flips on the main page, search page and favorites page.
+
+- How can a user make comments?
+
+  - An icon next to each flip can be clicked to open up a create comment field. 
+
+- Can a logged out user create comments?
+
+  - No.
+
+
+
+
+## Comments Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+
+   - **When** I'm on the / route
+   - **Then** there will be a note saying that I must log in to create comments
+
+2. **Given** that I am a logged in user and have clicked the create comment button
+   - **Then** a text field will appear that lets me add a comment to a flip.
+
+2. **Given** that I am a logged in user and have submitted a comment
+   - **Then** the comment will appear underneath the relevant flip
 
