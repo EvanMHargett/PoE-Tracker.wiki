@@ -99,7 +99,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
   - The correct form fields will not reset except for the ones that drew an error
 
 - What happens if the user enters the wrong password confirmation?
-  - The user will be prompted with a message that says "Passwords must match, learn to read before proceeding. This website is lost on you."
+  - The user will be prompted with a message that says "Passwords must match"
 
 ## Signup Acceptance Criteria
 
