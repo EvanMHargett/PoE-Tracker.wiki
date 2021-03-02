@@ -15,6 +15,7 @@ Schema of the SQLAlchemy database
 * unique constraint on `username`
 * unique constraint on `email`
 * SQLAlchemy `hasMany` `Favorites` association
+* SQLAlchemy `hasMany` `Comments` association
 
 ## `Items`
 | column name | data type | details               |
