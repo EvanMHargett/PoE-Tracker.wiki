@@ -285,53 +285,6 @@ As a user, I want to be able to favorite flips such that I can view them more ea
 
    - **Then** I will see a message stating you can only see your own favorites
 
-# Favorites
-
-
-As a user, I want to be able to favorite flips such that I can view them more easily.
-## Favorites Questions
-
-- What route will be used for displaying favorited flips?
-
-  - The "/users/:id/favorites" route will be used
-
-- What information will a flip display?
-
-  - The items required, output items, total price, total revenue, profit, and profit per trade.
-
-- What routes should be used to create a flip?
-
-  - Favorites will be created using a button beside each flip on the main page.
-
-- What is required for a user to make a favorite?
-
-  - The user must be logged in
-
-
-
-## Favorites Acceptance Criteria
-
-1. **Given** that I'm a user who has not signed up yet and
-
-   - **When** I'm on the / route
-   - **Then** there will a note that to favorite flips I need to login
-
-2. **Given** that I'm a logged in user and 
-   - **When** I'm on the / route
-   - **Then** flips will have an icon that allows me to favorite it next to each flip
-
-2. **Given** that I'm a logged in user and 
-   - **When** I'm on the / route and have favorited a flip
-   - **Then** the icon will be colored and the user can click it again to unfavorite it
-
-3. **When** I'm on the /user/:id/favorites for my own user id
-
-   - **Then** I will see all the flips that I have favorited
-
-3. **When** I'm on the /user/:id/favorites for another users' user id
-
-   - **Then** I will see a message stating you can only see your own favorites
-
 
 
 
