@@ -34,6 +34,11 @@ Schema of the SQLAlchemy database
 | input2Quantity     | integer  | |
 | output1Id     | integer  | not null, foreign key |
 | output1Quantity     | integer  | not null |
+| cost     | integer  | not null |
+| revenue     | integer  | not null |
+| trades     | integer  | not null |
+| profit     | integer  | not null |
+
 * `input1Id` references `Items` table
 * `input2Id` references `Items` table
 * `output1Id` references `Items` table
