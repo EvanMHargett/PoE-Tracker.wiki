@@ -193,7 +193,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 
 As a user, I want to be able to see all flips on the site. As a logged in user, I want to be able to create my own.
-## Signup Questions
+## Flips Questions
 
 - What route will be used for displaying flips?
 
@@ -217,7 +217,7 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
   - It will be sorted by profit, but unfiltered (all flips visisble)
 
 
-## Signup Acceptance Criteria
+## Flips Acceptance Criteria
 
 1. **Given** that I'm a user who has not signed up yet and
 
@@ -236,6 +236,58 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
 4. **When** I try to fill out the form with all fields 
 
    - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
+
+
+# Flips
+
+
+As a user, I want to be able to see all flips on the site. As a logged in user, I want to be able to create my own.
+## Flips Questions
+
+- What route will be used for displaying flips?
+
+  - The "/" route will be used
+
+- What information will a flip display?
+
+  - The items required, output items, total price, total revenue, profit, and profit per trade.
+
+- What routes should be used to create a flip?
+
+  - We will use "/flips/new" route
+
+- What is required for a user to make a post?
+
+  - The user must be logged in
+  - The user must provide at least 1 input item with a quantity used, and 1 output item with a quantity expected
+
+- Will the main page of flips be filtered at all?
+
+  - It will be sorted by profit, but unfiltered (all flips visisble)
+
+
+## Flips Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+
+   - **When** I'm on the / route
+   - **Then** there will be a page displaying all the flips, with a note that says to login to be able to comment/favorite
+
+2. **Given** that I'm a logged out user and 
+   - **When** I'm on the /flips/new route
+   - **Then** I will be redirect to the '/login' route and given an error message
+
+
+3. **When** I try to fill out the form without a required input
+
+   - **Then** at the top of the form, I will see a red message Please fill in all required fields
+
+4. **When** I try to fill out the form with all fields 
+
+   - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
+
+
+
 
 
 
