@@ -21,7 +21,6 @@ Schema of the SQLAlchemy database
 | id          | integer    | not null, primary key |
 | name      | string    | not null |
 | priceInC    | integer  | not null |
-* `userId` references `Users` table
 * SQLAlchemy `hasMany` `Flips` association
 
 ## `Flips`
