@@ -192,7 +192,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 # Flips
 
 
-As a user, I want to be able to see all flips on the site. As a logged in user, I want to be able to create my own.
+As a user, I want to be able to see all flips on the site. As a logged in user, I want to be able to create my own flips.
 ## Flips Questions
 
 - What route will be used for displaying flips?
