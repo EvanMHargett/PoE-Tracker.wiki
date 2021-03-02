@@ -20,9 +20,7 @@ Schema of the SQLAlchemy database
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
 | name      | string    | not null |
-| price_in_c    | integer  | not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
+| priceInC    | integer  | not null |
 * `userId` references `Users` table
 * SQLAlchemy `hasMany` `Flips` association
 
