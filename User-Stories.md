@@ -175,10 +175,9 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
    - **When** I hit the logout button
    - **Then** the server will activate the '/logout' path and redirect to home page as unauthorized user
 
-2. **Given** that I'm a logged-in user
+2. **Given** that I'm a logged-out user
 
-   - **When** I hit the logout button
-   - **Then** the server will redirect to the root '/' route
+   - **Then** the logout button will not be visible
 
 
 
