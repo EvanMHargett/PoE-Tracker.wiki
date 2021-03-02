@@ -128,7 +128,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 ---
 
-As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+As a first-time user who just wants to demo PoE Tracker, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access PoE Tracker without having to go through the trouble of creating a new account.
 
 ## Demo User Questions
 
