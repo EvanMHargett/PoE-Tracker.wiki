@@ -11,6 +11,7 @@ Here is my list of features for PoE Tracker:
  * Shows names and quantities of inputs and outputs
  * Shows expected profit, profit/trade and total cost
  * Information on pricing is retrieved from poe.ninja (manually initially, automatically if enough time)
+ * Users can make their own flips
 ### 4. Favoriting Flips
  * Users can favorite specific flips
  * Favorited flips are displayed in a separate feed
