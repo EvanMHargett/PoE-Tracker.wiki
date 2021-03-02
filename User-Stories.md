@@ -272,15 +272,15 @@ As a user, I want to be able to favorite flips such that I can view them more ea
    - **When** I'm on the / route
    - **Then** flips will have an icon that allows me to favorite it next to each flip
 
-2. **Given** that I'm a logged in user and 
+3. **Given** that I'm a logged in user and 
    - **When** I'm on the / route and have favorited a flip
    - **Then** the icon will be colored and the user can click it again to unfavorite it
 
-3. **When** I'm on the /user/:id/favorites for my own user id
+4. **When** I'm on the /user/:id/favorites for my own user id
 
    - **Then** I will see all the flips that I have favorited
 
-3. **When** I'm on the /user/:id/favorites for another users' user id
+5. **When** I'm on the /user/:id/favorites for another users' user id
 
    - **Then** I will see a message stating you can only see your own favorites
 
@@ -330,9 +330,6 @@ As a user, I can search for flips by multiple categories.
 As a user, I can comment on flips to store information for later.
 ## Comments Questions
 
-- What route will be used for displaying searched flips?
-
-  - Comments should be displayed under all relevant flips on the main page, search page and favorites page.
 
 - How can a user make comments?
 
