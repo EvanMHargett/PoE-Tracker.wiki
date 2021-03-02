@@ -82,7 +82,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
 - What routes should we use for signup?
 
-  - We will use "/register" route
+  - We will use "/signup" route
 
 - Where should the user be redirected after signup?
 
@@ -134,31 +134,8 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
 
 - Will the user enter a username or an email address to login?
 
-  - User will login via email 'demo@demo.com' and password 'password'
+  - User will login via a button that automatically logs them in as the demo user
 
-- What routes should we use for login?
-
-  - User will login via /login route
-
-- Where should the user be redirected after login?
-
-  - User will be redirected to the "/" route
-
-- Will we allow OAuth authentication via a third party?
-
-  - Not yet -- we haven't learned it
-
-- What happens if the user doesn't exist yet?
-
-  - Display the message User authentication failed. Please try again.
-
-- What happens if the user enters the wrong password?
-
-  - Display the message User authentication failed. Please try again.
-
-- Should this story include allowing a user to reset their password?
-
-  - Not yet -- maybe in a future story
 
 - Should logging in use session-based or use token-based authentication?
   - We will use token-based authorization for now
@@ -168,12 +145,12 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
 1. **Given** that I'm a logged-out user
 
    - **When** I'm on the /login route
-   - **Then** there will be a login form with an email and password field and a "Login" button to submit the form.
+   - **Then** there will be a login form with an email and password field and a "Login" button to submit the form and a demo button.
 
-2. **Given** that I am a logged-in user
+2. **Given** that I am a logged-out user
 
-   - **When** I refresh the homepage at the "/" route
-   - **Then** I will still be logged in
+   - **When** I click the demo button
+   - **Then** I be logged in and redirected to the '/' page
 
 # Logout
 
@@ -202,3 +179,128 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
    - **When** I hit the logout button
    - **Then** the server will redirect to the root '/' route
+
+
+
+
+
+
+
+
+
+
+# Signup
+
+
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Bad Reads.
+
+## Signup Questions
+
+- Will the user enter a username and an email address to signup?
+
+  - The user will need a username (alias) and an email address to signup
+
+- Will we confirm their password during signup?
+
+  - Yes. We will require the user to enter their password twice.
+
+- What routes should we use for signup?
+
+  - We will use "/signup" route
+
+- Where should the user be redirected after signup?
+
+  - The user should be redirected to "/" route
+
+- Will we allow OAuth authentication via a third party?
+
+  - Not yet -- maybe in a future story
+
+- What happens if the user with the username or email already exists?
+
+  - If the username exists, the user will be prompted with a message that says "That username already exists, please choose another"
+  - If the email exists, the user will be prompted with a message that says "That email already exists, please choose another"
+  - The correct form fields will not reset except for the ones that drew an error
+
+- What happens if the user enters the wrong password confirmation?
+  - The user will be prompted with a message that says "Passwords must match, learn to read before proceeding. This website is lost on you."
+
+## Signup Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+
+   - **When** I'm on the /signup route
+   - **Then** there will be a signup form with an email, username, and password field and a "Sign Up" button to submit the form.
+
+2. **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+
+   - **Then** at the top of the form, I will see a red message User with that email or username already exists.
+
+3. **When** I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
+
+   - **Then** at the top of the form, I will see a red message Password must be at least 6 characters long.
+
+4. **When** I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+
+   - **Then** I will be redirected to the homepage at the / route.
+
+5. **Given** that I am a user that just signed up
+   - **When** I refresh the homepage at the / route
+   - **Then** I will still be logged in
+
+# Demo User
+
+---
+
+As a first-time user who just wants to demo Bluebird, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Bluebird without having to go through the trouble of creating a new account.
+
+## Demo User Questions
+
+- Will the user enter a username or an email address to login?
+
+  - User will login via a button that automatically logs them in as the demo user
+
+
+- Should logging in use session-based or use token-based authentication?
+  - We will use token-based authorization for now
+
+## Demo User Acceptance Criteria
+
+1. **Given** that I'm a logged-out user
+
+   - **When** I'm on the /login route
+   - **Then** there will be a login form with an email and password field and a "Login" button to submit the form and a demo button.
+
+2. **Given** that I am a logged-out user
+
+   - **When** I click the demo button
+   - **Then** I be logged in and redirected to the '/' page
+
+# Logout
+
+---
+
+As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
+
+## Logout Questions
+
+- how will the user logout?
+
+  - by clicking a logout button
+
+- where will the user redirect after logging out?
+
+  - redirect to the root '/' route as an unathorized user
+
+## Logout Acceptance Criteria
+
+1. **Given** that im a logged-in user
+
+   - **When** I hit the logout button
+   - **Then** the server will activate the '/logout' path and redirect to home page as unathorized user
+
+2. **Given** that im a logged-in user
+
+   - **When** I hit the logout button
+   - **Then** the server will redirect to the root '/' route
+
