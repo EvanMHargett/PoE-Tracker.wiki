@@ -19,5 +19,5 @@ Here is my list of features for PoE Tracker:
  * Can search for name, raw profit, profit/trade, and total cost
 ### 6. Commenting on flips
  * Users can make personal notes about a given flip
- * Unfollow users
+
 
