@@ -215,6 +215,10 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
 
   - It will be sorted by profit, but unfiltered (all flips visisble)
 
+- How can a user edit/delete a flip?
+
+  - Currently, only an administrator account can edit/delete flips. This isn't ideal, however the intention is that eventually all relevant flips will be created and the ability for any user to create flips will be disabled. 
+
 
 ## Flips Acceptance Criteria
 
@@ -235,6 +239,10 @@ As a user, I want to be able to see all flips on the site. As a logged in user, 
 4. **When** I try to fill out the form with all fields 
 
    - **Then** I will be redirected to the homepage at the / route, and the flip will appear.
+
+5  **Given** that I'm an admin user
+   - **When** I view flips on the main page
+   - **Then** I have the option to edit and delete them via clicking on icons
 
 
 # Favorites
@@ -339,6 +347,13 @@ As a user, I can comment on flips to store information for later.
 
   - No.
 
+- How can a user delete their comments?
+ 
+  - By clicking on a delete icon next to each of their comments.
+
+- How can a user edit their comments?
+
+  - When a user clicks on the edit icon next to a comment, a text field appears with a placeholder of their previous comment. By inputting a new comment and clicking the submit edit button, the post is updated
 
 
 
@@ -352,6 +367,12 @@ As a user, I can comment on flips to store information for later.
 2. **Given** that I am a logged in user and have clicked the create comment button
    - **Then** a text field will appear that lets me add a comment to a flip.
 
-2. **Given** that I am a logged in user and have submitted a comment
+3. **Given** that I am a logged in user and have submitted a comment
    - **Then** the comment will appear underneath the relevant flip
+
+4. **Given** that I am a logged in user and have submitted a comment
+   - **Then** an edit icon that will allow me to edit the comment will appear next to the comment
+
+5. **Given** that I am a logged in user and have submitted a comment
+   - **Then** a delete icon that will allow me to delete the comment will appear next to the comment
 
